@@ -1,0 +1,8 @@
+{
+  "uuid": "quiet-network-failures@melihcimen.github.io",
+  "name": "Quiet Network Failures",
+  "description": "Stops the 'Connection failed' notification when NetworkManager fails on its own, for example during autoconnect retries or when a network goes out of range. You still get the notification when you pick a network yourself and it fails.",
+  "shell-version": ["50"],
+  "url": "https://github.com/melihcimen/gnome-quiet-network-failures",
+  "version": 1
+}
