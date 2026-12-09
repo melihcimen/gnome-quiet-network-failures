@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/logo.png" width="128" alt=""></p>
+
 # Quiet Network Failures
 
 A GNOME Shell extension that stops the "Connection failed" notification
