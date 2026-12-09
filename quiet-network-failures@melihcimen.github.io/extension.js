@@ -1,5 +1,4 @@
 import GLib from 'gi://GLib';
-import GLib from 'gi://GLib';
 import NM from 'gi://NM';
 
 import {Extension, InjectionManager} from 'resource:///org/gnome/shell/extensions/extension.js';
